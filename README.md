@@ -1,6 +1,6 @@
 # Análisis Exploratorio de Precios, Descuentos y Calificaciones en E-Commerce
 
-En el comercio electrónico, las rebajas agresivas suelen presentarse como el principal motor de conversión y satisfacción del cliente. Sin embargo, cuando se analiza un catálogo completo desde los datos, surgen preguntas clave para cualquier estrategia comercial: ¿son reales los porcentajes de descuento publicados?, ¿qué categorías sostienen el volumen de oferta y cuáles lideran las promociones?, ¿existe algún vínculo real entre el tamaño del descuento y la calificación que otorgan los compradores?
+En el comercio electrónico, las rebajas agresivas suelen presentarse como el principal motor de conversión y satisfacción del cliente. Sin embargo, cuando se analiza un catálogo completo desde los datos, surgen preguntas clave para cualquier estrategia comercial: **¿son reales los porcentajes de descuento publicados?, ¿qué categorías sostienen el volumen de oferta y cuáles lideran las promociones?, ¿existe algún vínculo real entre el tamaño del descuento y la calificación que otorgan los compradores?**
 
 Este proyecto aborda estas preguntas mediante un Análisis Exploratorio de Datos (EDA) sobre un catálogo de **1.465 publicaciones de e-commerce**, aplicando técnicas de limpieza, auditoría matemática de precios, estadística descriptiva y visualización en Python.
 
