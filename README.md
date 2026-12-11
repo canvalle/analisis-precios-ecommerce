@@ -40,7 +40,7 @@ Tres categorías dominan ampliamente la oferta disponible: **Electronics**, **Ho
 
 Aunque **HomeImprovement** registra el descuento promedio más alto (~57%), su participación en cantidad de artículos es marginal. El verdadero motor promocional del negocio reside en **Computers&Accessories** y **Electronics**, que combinan un volumen masivo de publicaciones con descuentos promedio superiores al **50%**.
 
-![Cantidad de productos y descuento promedio por categoría](images/eda_categorias.png)
+![Cantidad de productos y descuento promedio por categoría](images/eda_categories.png)
 
 ### 3. Dispersión de precios en las categorías principales
 Al aislar las tres categorías líderes del catálogo, **Electronics** presenta la mayor amplitud de precios y la mediana más elevada, impulsada por artículos de gama alta que superan ampliamente el rango intercuartílico. En contraste, **Computers&Accessories** concentra productos de ticket más accesible pero aplica los descuentos medianos más altos de todo el grupo (~56%).
@@ -55,15 +55,25 @@ El análisis bivariado y la matriz de correlación desmienten la hipótesis de q
 * La gran mayoría de los artículos mantiene calificaciones sólidas (entre **3,8 y 4,5 estrellas**) independientemente de si tienen un 10% o un 80% de descuento, lo que indica que las promociones no se utilizan únicamente para liquidar inventario mal valorado.
 
 ![Relación entre descuento y calificación y matriz de correlación](images/correlacion_descuento_rating.png)
+---
+
+## Tecnologías Utilizadas
+* **Python 3.13**
+
+* **Pandas y NumPy:** Limpieza de datos, transformación de tipos, auditoría de métricas y agregaciones.
+
+* **Matplotlib y Seaborn:** Visualización estadística, escalas logarítmicas y matrices de correlación.
+
+* **Jupyter Notebook / VS Code:** Entorno de desarrollo interactivo y documentación.
 
 ---
 
 ## Estructura del Repositorio
 
 ```text
-ecommerce-prices-eda/
+analisis-precios-ecommerce/
 ├── data/
-│   └── raw_amazon.csv                  # Dataset original. Fuente: Kaggle
+│   └── raw_amazon.csv                   # Dataset original. Fuente: Kaggle
 ├── images/
 │   ├── correlacion_descuento_rating.png
 │   ├── distribucion_top_categorias.png
